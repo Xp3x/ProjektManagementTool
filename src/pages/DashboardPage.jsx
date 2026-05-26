@@ -58,11 +58,6 @@ export default function DashboardPage() {
             </CardContent>
           </Card>
         </Grid>
-        <Grid item xs={12} md={6}>
-          <Alert severity="info">
-            Navigation is filtered by role in the frontend. Real access control must be enforced by the backend.
-          </Alert>
-        </Grid>
         <Grid item xs={12}>
           <Card>
             <CardContent>

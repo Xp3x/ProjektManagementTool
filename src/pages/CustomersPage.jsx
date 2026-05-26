@@ -13,7 +13,6 @@ export default function CustomersPage() {
   return (
     <ResourceCrudPage
       title="Customers"
-      subtitle="Customers send CustomerRequestDto { name }; project fields are response-only."
       service={customersService}
       fields={fields}
       columns={columns}

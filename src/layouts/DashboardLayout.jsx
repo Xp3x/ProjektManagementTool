@@ -68,7 +68,6 @@ export default function DashboardLayout() {
         </Box>
       </Toolbar>
       <Divider sx={{ borderColor: 'rgba(255,255,255,0.12)' }} />
-      {/* TODO: Backend must still enforce authorization; this is only frontend navigation filtering. */}
       <List sx={{ px: 1.5, py: 2, flexGrow: 1 }}>
         {visibleNavItems.map((item) => {
           const selected = location.pathname.startsWith(item.path);

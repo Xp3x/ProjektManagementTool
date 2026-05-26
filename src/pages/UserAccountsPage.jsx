@@ -207,10 +207,6 @@ export default function UserAccountsPage() {
       />
 
       <Stack spacing={2}>
-        <Alert severity="info">
-          {/* TODO: Replace frontend-only route guarding with backend session or JWT authorization when available. */}
-          User management is admin-only in the frontend. The backend must still enforce authorization.
-        </Alert>
         {error && (
           <Alert severity="error" sx={{ whiteSpace: 'pre-line' }}>
             {error}

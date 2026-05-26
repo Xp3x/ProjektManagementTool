@@ -32,8 +32,6 @@ export async function restoreProject(projectId) {
 }
 
 export async function assignProjectEmployee(projectId, employeeId) {
-  // TODO: If PATCH /projects/{projectId}/employees/{employeeId} is not implemented yet,
-  // keep this call failing visibly instead of falling back to the replacing PUT endpoint.
   const { data } = await apiClient.patch(
     `/projects/${asNumber(projectId)}/employees/${asNumber(employeeId)}`,
   );
@@ -41,7 +39,6 @@ export async function assignProjectEmployee(projectId, employeeId) {
 }
 
 export async function assignProjectEmployees(projectId, employeeIds) {
-  // Replaces the full project employee list. Do not use this for single-employee assignment.
   const { data } = await apiClient.put(`/projects/${projectId}/employees`, {
     employeeIds: employeeIds.map((employeeId) => asNumber(employeeId)),
   });

@@ -150,7 +150,6 @@ export default function EmployeesPage() {
     <>
       <PageHeader
         title="Employees"
-        subtitle="Assign existing Employee profiles to projects. Employee profiles are created from EMPLOYEE user accounts."
         actionLabel="Assign employee"
         actionIcon={<AssignmentIndIcon />}
         onAction={openAssignDialog}

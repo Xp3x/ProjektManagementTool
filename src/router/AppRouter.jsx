@@ -32,7 +32,6 @@ export function AppRouter() {
             <Route path="dashboard" element={<DashboardPage />} />
           </Route>
 
-          {/* TODO: Backend authorization must enforce these permissions server-side. */}
           <Route element={<RoleBasedRoute allowedRoles={roles.admin} />}>
             <Route path="user-accounts" element={<UserAccountsPage />} />
             <Route path="customers" element={<CustomersPage />} />

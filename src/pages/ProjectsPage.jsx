@@ -386,7 +386,6 @@ export default function ProjectsPage() {
     <>
       <PageHeader
         title="Projects"
-        subtitle="Projects send ProjectRequestDto { name, customerId, projectleadId }; response-only fields stay read-only."
         actionLabel={canManageProjects ? 'New project' : undefined}
         actionIcon={<AddIcon />}
         onAction={openCreateDialog}
@@ -492,13 +491,14 @@ export default function ProjectsPage() {
                             {canManageProjects ? (
                               <>
                                 <Tooltip title="Edit project">
-                                  <IconButton onClick={() => openEditDialog(project)}>
+                                  <IconButton aria-label="Edit project" onClick={() => openEditDialog(project)}>
                                     <EditIcon />
                                   </IconButton>
                                 </Tooltip>
                                 <Tooltip title="Assign employees">
                                   <span>
                                     <IconButton
+                                      aria-label="Assign employees"
                                       onClick={() => openAssignmentDialog(project)}
                                       disabled={archived || saving}
                                     >
@@ -509,7 +509,11 @@ export default function ProjectsPage() {
                                 {archived ? (
                                   <Tooltip title="Restore project">
                                     <span>
-                                      <IconButton onClick={() => handleRestore(project)} disabled={saving}>
+                                      <IconButton
+                                        aria-label="Restore project"
+                                        onClick={() => handleRestore(project)}
+                                        disabled={saving}
+                                      >
                                         <UnarchiveOutlinedIcon />
                                       </IconButton>
                                     </span>
@@ -517,14 +521,22 @@ export default function ProjectsPage() {
                                 ) : (
                                   <Tooltip title="Archive project">
                                     <span>
-                                      <IconButton onClick={() => handleArchive(project)} disabled={saving}>
+                                      <IconButton
+                                        aria-label="Archive project"
+                                        onClick={() => handleArchive(project)}
+                                        disabled={saving}
+                                      >
                                         <ArchiveOutlinedIcon />
                                       </IconButton>
                                     </span>
                                   </Tooltip>
                                 )}
                                 <Tooltip title="Delete project">
-                                  <IconButton color="error" onClick={() => setDeleteTarget(project)}>
+                                  <IconButton
+                                    aria-label="Delete project"
+                                    color="error"
+                                    onClick={() => setDeleteTarget(project)}
+                                  >
                                     <DeleteOutlineIcon />
                                   </IconButton>
                                 </Tooltip>

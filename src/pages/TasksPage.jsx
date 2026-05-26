@@ -245,7 +245,6 @@ export default function TasksPage() {
     <>
       <PageHeader
         title="Tasks"
-        subtitle="Tasks send TaskRequestDto { name, description, employeeId, projectId, status }."
         actionLabel="New task"
         actionIcon={<AddIcon />}
         onAction={openCreateDialog}

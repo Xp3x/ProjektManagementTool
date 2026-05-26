@@ -13,7 +13,6 @@ export default function ProjectLeadsPage() {
   return (
     <ResourceCrudPage
       title="Projectleads"
-      subtitle="Project leads send ProjectleadRequestDto { name }; project fields are response-only."
       service={projectLeadsService}
       fields={fields}
       columns={columns}
